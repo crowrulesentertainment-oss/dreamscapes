@@ -58,3 +58,52 @@ body{background:#050711}
 @keyframes dreamGlow{0%,100%{opacity:.45;transform:translateY(0)}50%{opacity:.9;transform:translateY(-8px)}}
 @media(min-width:1100px){.world-card{height:355px}.hero-content{margin-left:10vw}.path-grid{gap:20px}}
 @media(max-width:760px){.hero-image{background-position:58% center}.hero-shade{background:linear-gradient(90deg,#050711e8,#05071199 75%,#05071166),linear-gradient(0deg,#050711 0%,transparent 40%)}.path-art{height:190px}.world-card{height:285px}}
+
+
+/* CUSTOM RAVEN IDENTITY + IMMERSIVE DREAMWORLD */
+.brand-mark{width:48px;height:48px;border:0;border-radius:50%;background:radial-gradient(circle,#263247 0%,#0a1020 68%);box-shadow:0 0 22px #d6b47726;overflow:visible}
+.brand-mark img{display:block;width:100%;height:100%;object-fit:contain;filter:drop-shadow(0 0 7px #d9b66c55)}
+.footer .brand-mark{width:46px;height:46px}
+.dream-gate{min-height:690px;position:relative;isolation:isolate;display:flex;align-items:center;overflow:hidden;background:#050815}
+.dream-gate:before,.dream-gate:after{content:"";position:absolute;inset:0;pointer-events:none}
+.dream-gate:before{z-index:-2;background:url('https://images.unsplash.com/photo-1462331940025-496dfbfc7564?auto=format&fit=crop&w=2200&q=92') center 48%/cover;animation:gateDrift 32s ease-in-out infinite alternate;filter:saturate(.92) contrast(1.12)}
+.dream-gate:after{z-index:-1;background:radial-gradient(ellipse at 68% 48%,#7e91ff20,transparent 27%),linear-gradient(90deg,#050815f5 0%,#050815d9 40%,#05081555 78%,#05081544),linear-gradient(0deg,#050815 0%,transparent 35%,#05081555 100%)}
+.gate-stars{position:absolute;inset:0;pointer-events:none;opacity:.7;background-image:radial-gradient(2px 2px at 14% 25%,#fff 45%,transparent 70%),radial-gradient(1px 1px at 74% 18%,#d8e4ff 45%,transparent 70%),radial-gradient(2px 2px at 83% 66%,#f2d8a3 45%,transparent 70%),radial-gradient(1px 1px at 55% 78%,#fff 45%,transparent 70%),radial-gradient(1px 1px at 92% 36%,#fff 45%,transparent 70%);background-size:370px 310px;animation:starFloat 42s linear infinite}
+.gate-copy{position:relative;z-index:1;width:min(760px,78vw);margin:60px 0 60px 11vw}
+.gate-copy h1{font-size:clamp(58px,8.6vw,112px);margin:24px 0}
+.gate-copy p{max-width:580px;color:#e0e4f0;font-size:15px;line-height:1.9}
+.gate-orb{position:absolute;width:min(40vw,520px);aspect-ratio:1;right:7vw;top:50%;transform:translateY(-50%);border:1px solid #d6c3ff55;border-radius:50%;box-shadow:0 0 90px #8e84ff22,inset 0 0 90px #8e84ff14;pointer-events:none;animation:orbPulse 8s ease-in-out infinite}
+.gate-orb:before,.gate-orb:after{content:"";position:absolute;border-radius:50%;inset:8%;border:1px solid #e6c27d55;transform:rotateX(68deg) rotateZ(-25deg)}
+.gate-orb:after{inset:19%;border-color:#b7d8ff55;transform:rotateX(68deg) rotateZ(35deg)}
+.gate-orb span{position:absolute;inset:34%;border-radius:50%;background:radial-gradient(circle,#f6e8c8a8 0%,#9b8bdf42 25%,#5265b21c 52%,transparent 72%);filter:blur(4px);animation:orbPulse 5s ease-in-out infinite alternate}
+.gate-scroll{display:inline-flex;align-items:center;gap:14px;margin-top:38px;color:#e5d4ae;font-size:10px;letter-spacing:.22em;text-transform:uppercase}
+.gate-scroll:before{content:"";width:44px;height:1px;background:var(--gold)}
+.worlds-intro{max-width:780px;margin:0 auto 48px;text-align:center}
+.worlds-intro p{color:var(--muted);font-size:14px}
+.world-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.world-card{height:380px;border-radius:2px;isolation:isolate;background-color:#11182b}
+.world-card:after{content:"";position:absolute;inset:0;z-index:-1;opacity:0;background:linear-gradient(130deg,#d9c5ff20,transparent 45%,#d6b47725);transition:opacity .35s}
+.world-card:hover:after{opacity:1}
+.world-card:nth-child(1){background-image:url('https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=90')}
+.world-card:nth-child(2){background-image:url('https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=1200&q=90')}
+.world-card:nth-child(3){background-image:url('https://images.unsplash.com/photo-1462331940025-496dfbfc7564?auto=format&fit=crop&w=1200&q=90')}
+.world-card:nth-child(4){background-image:url('https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=1200&q=90')}
+.world-card:nth-child(5){background-image:url('https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1200&q=90')}
+.world-card:nth-child(6){background-image:url('https://images.unsplash.com/photo-1534796636912-3b95b3ab5986?auto=format&fit=crop&w=1200&q=90')}
+.world-card:nth-child(1):before{background:linear-gradient(0deg,#050711f5,#05071155 48%,#101c1230)}
+.world-card:nth-child(2):before{background:linear-gradient(0deg,#050711f5,#05071135 55%,#09182b40)}
+.world-card:nth-child(3):before{background:linear-gradient(0deg,#050711f5,#05071138 55%,#11113d35)}
+.world-card:nth-child(4):before{background:linear-gradient(0deg,#050711f5,#05071140 55%,#301d3b45)}
+.world-card:nth-child(5):before{background:linear-gradient(0deg,#050711f5,#05071135 55%,#80633b20)}
+.world-card:nth-child(6):before{background:linear-gradient(0deg,#050711f5,#05071130 55%,#25214b40)}
+.world-card h3{font-size:30px}
+.world-card .world-tag{display:inline-block;margin-bottom:10px;color:#f0d9a6;font-size:9px;letter-spacing:.24em}
+.world-card .world-enter{display:inline-block;margin-top:17px;font-size:10px;letter-spacing:.16em;color:#f0d9a6;text-transform:uppercase}
+.world-card .world-enter:after{content:"  ↗"}
+.dreamworld-outro{position:relative;overflow:hidden;background:linear-gradient(110deg,#111329,#080d1a 65%,#15132a);border-top:1px solid #dbe8ff18;border-bottom:1px solid #dbe8ff18}
+.dreamworld-outro:before{content:"";position:absolute;width:500px;height:500px;right:-120px;top:-260px;border:1px solid #c8b1f344;border-radius:50%;box-shadow:0 0 0 35px #c8b1f30a,0 0 0 75px #c8b1f308}
+@keyframes gateDrift{from{transform:scale(1.02) translate3d(-.5%,0,0)}to{transform:scale(1.13) translate3d(.7%,-1%,0)}}
+@keyframes starFloat{from{transform:translate3d(0,0,0)}to{transform:translate3d(-40px,24px,0)}}
+@keyframes orbPulse{0%,100%{opacity:.55;filter:brightness(.85)}50%{opacity:1;filter:brightness(1.35)}}
+@media(max-width:760px){.brand-mark{width:42px;height:42px}.dream-gate{min-height:660px}.gate-copy{width:auto;margin:85px 7vw 65px}.gate-copy h1{font-size:clamp(54px,13vw,78px)}.gate-copy p{font-size:13px}.gate-orb{width:65vw;right:-18vw;top:30%;opacity:.5}.world-grid{grid-template-columns:1fr}.world-card{height:330px}.worlds-intro{text-align:left}}
+@media(prefers-reduced-motion:reduce){.dream-gate:before,.gate-stars,.gate-orb,.gate-orb span{animation:none!important}}
